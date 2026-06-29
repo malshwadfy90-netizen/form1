@@ -1,0 +1,102 @@
+body{
+    font-family:Arial,sans-serif;
+    background-color: rgb(247, 250, 252);
+}
+#hero{
+    background-color: rgb(228, 238, 247);
+    width: 100%;
+    border: 20px;
+}
+#hero img{
+    width: 300px;
+    border: 5px solid black;
+    border-radius: 20px;
+}
+.card{
+    background-color: rgb(228, 238, 247);
+    width: 100%;
+    border: 20px;
+    padding:12px 20px;
+}
+button{
+    background-color: blue;
+    color:white;
+    border:none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0,3s;
+    padding:12px 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+button:hover{
+    background-color:rgb(165, 110, 218)
+}
+h1,
+h2,
+p{
+line-height: 1.6;
+font-weight: bold;
+}
+h1,
+h2{
+    color:blue;
+    text-align:center;
+    font-size:40px;
+}
+ul{
+    color:brown;
+    font-weight: bold;
+}
+a{
+    text-decoration: none;
+    color:black;
+    font-size: larger;
+}
+a:hover{
+    background-color: rgb(227, 204, 204);
+}
+h3,
+h4{
+    font-weight: 400;
+    font-size: 30px;
+    color: black;
+
+}
+form{
+    line-height: 1.6;
+    font-weight: 400;
+}
+label{
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+input{
+    display: block;
+    width: 100%;
+    padding:12px;
+    margin-bottom: 16px;
+    border:1px solid #cccccc;
+    border-radius: 10px;
+}
+input:focus{
+    outline: none;
+    border-color: blueviolet;
+   background-color:#fae7e7;
+   border-radius: 20px;
+}
+select,
+textarea{
+    display: block;
+    width: 100%;
+    padding:12px;
+    border-radius: 10px;
+}
+select:hover,
+textarea:hover{
+    outline: none;
+    border-radius: 20px;
+    background-color:#fae7e7; 
+    border-color: blueviolet;
+}
